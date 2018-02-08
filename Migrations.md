@@ -7,119 +7,119 @@
 | `CreateAlabamaIncomeTaxInformationTable ` |   |
 | `InsertTaxData ` | This migration inserts the default tax data into the above tables.  |
 
-The following governmental units and taxes are included in the default tax data.
+The following governmental units and tax classes are included in the default tax data.
 
 # US
 ```
-FederalIncome::class
-FederalUnemployment::class
-Medicare::class
-MedicareEmployer::class
-SocialSecurity::class
-SocialSecurityEmployer::class
+FederalIncome
+FederalUnemployment
+Medicare
+MedicareEmployer
+SocialSecurity
+SocialSecurityEmployer
 ```
 ## Alabama
 ```
-AlabamaIncome::class
-AlabamaUnemployment::class
+AlabamaIncome
+AlabamaUnemployment
 ```
 ### Attalla
 ```
-AttallaOccupational::class
+AttallaOccupational
 ```
 ### Auburn
 ```
-AuburnOccupational::class
+AuburnOccupational
 ```
 ### BearCreek
 ```
-BearCreekOccupational::class
+BearCreekOccupational
 ```
 ### Bessemer
 ```
-BessemerOccupational::class
+BessemerOccupational
 ```
 ### Birmingham
 ```
-BirminghamOccupational::class
+BirminghamOccupational
 ```
 ### Brilliant
 ```
-BrilliantOccupational::class
+BrilliantOccupational
 ```
 ### Fairfield
 ```
-FairfieldOccupational::class
+FairfieldOccupational
 ```
 ### Gadsden
 ```
-GadsdenOccupational::class
+GadsdenOccupational
 ```
 ### Glencoe
 ```
-GlencoeOccupational::class
+GlencoeOccupational
 ```
 ### Goodwater
 ```
-GoodwaterOccupational::class
+GoodwaterOccupational
 ```
 ### Guin
 ```
-GuinOccupational::class
+GuinOccupational
 ```
 ### Hackleburg
 ```
-HackleburgOccupational::class
+HackleburgOccupational
 ```
 ### Haleyville
 ```
-HaleyvilleOccupational::class
+HaleyvilleOccupational
 ```
 ### Hamilton
 ```
-HamiltonOccupational::class
+HamiltonOccupational
 ```
 ### Leeds
 ```
-LeedsOccupational::class
+LeedsOccupational
 ```
 ### Lynn
 ```
-LynnOccupational::class
+LynnOccupational
 ```
 ### Midfield
 ```
-MidfieldOccupational::class
+MidfieldOccupational
 ```
 ### Mosses
 ```
-MossesOccupational::class
+MossesOccupational
 ```
 ### Opelika
 ```
-OpelikaOccupational::class
+OpelikaOccupational
 ```
 ### RainbowCity
 ```
-RainbowCityOccupational::class
+RainbowCityOccupational
 ```
 ### RedBay
 ```
-RedBayOccupational::class
+RedBayOccupational
 ```
 ### Shorter
 ```
-ShorterOccupational::class
+ShorterOccupational
 ```
 ### Southside
 ```
-SouthsideOccupational::class
+SouthsideOccupational
 ```
 ### Sulligent
 ```
-SulligentOccupational::class
+SulligentOccupational
 ```
 ### Tuskegee
 ```
-TuskegeeOccupational::class
+TuskegeeOccupational
 ```
