@@ -1,4 +1,4 @@
-1. go to https://www.census.gov/geo/maps-data/data/tiger-cart-boundary.html
+1. go to https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html
 2. download the shapes file for states (latest as of writing: `cb_2017_us_state_500k.zip`)
 3. extract contents of zip to folder
 4. run `shp2pgsql -I -s 4326 cb_2017_us_state_500k.shp > cb_2017_us_state_500k.sql`
